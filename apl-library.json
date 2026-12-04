@@ -1,0 +1,20 @@
+{
+  "name": "xformers",
+  "package": "xformers",
+  "version": "1.0.0",
+  "title": "مكتبة xformers — مكتبة xformers للغة APL للغة APL",
+  "description": "مكتبة xformers للغة APL. كلمات عربية للغة APL تلف حزمة xformers.",
+  "entry": "xformers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xformers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xformers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xformers"
+}
